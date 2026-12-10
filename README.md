@@ -51,7 +51,7 @@ Projects will be added here as I build and complete them.
 🌐 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/aadityashukla377
-- GitHub: https://github.com/YOUR_USERNAME
+- GitHub: https://github.com/aaditya-cse
 
 ---
 
